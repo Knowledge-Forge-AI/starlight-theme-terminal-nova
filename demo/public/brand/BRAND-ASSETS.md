@@ -43,12 +43,12 @@ projection (104,408 bytes, SHA-256
 unused projection and was removed after its receipt was retained in the
 superseded export manifest.
 
-## Source trace
+## Archived source paths and blobs
 
-- [favicon-on-dark.svg](https://github.com/Knowledge-Forge-AI/theme-forge-terminal-nova/blob/461d9add96ed6c04b341e31305697a9046eed1a8/docs/public/favicon-on-dark.svg): Git blob 78dbdea30e474040ce4afaf77b58985059699cb8.
-- [favicon-on-light.svg](https://github.com/Knowledge-Forge-AI/theme-forge-terminal-nova/blob/461d9add96ed6c04b341e31305697a9046eed1a8/docs/public/favicon-on-light.svg): Git blob cb749a9ab045d3f23e589eba31ddc59e2ca12cd3.
-- [theme-forge-terminal-nova-mark-on-dark.svg](https://github.com/Knowledge-Forge-AI/theme-forge-terminal-nova/blob/461d9add96ed6c04b341e31305697a9046eed1a8/docs/src/assets/brand/theme-forge-terminal-nova-mark-on-dark.svg): Git blob 620a8d3bb4a43c0414feee886d7a743998fc7ffb.
-- [theme-forge-terminal-nova-mark-on-light.svg](https://github.com/Knowledge-Forge-AI/theme-forge-terminal-nova/blob/461d9add96ed6c04b341e31305697a9046eed1a8/docs/src/assets/brand/theme-forge-terminal-nova-mark-on-light.svg): Git blob 184978caed40392052ef6900b8b3c88801be5def.
+- `docs/public/favicon-on-dark.svg`: Git blob 78dbdea30e474040ce4afaf77b58985059699cb8.
+- `docs/public/favicon-on-light.svg`: Git blob cb749a9ab045d3f23e589eba31ddc59e2ca12cd3.
+- `docs/src/assets/brand/theme-forge-terminal-nova-mark-on-dark.svg`: Git blob 620a8d3bb4a43c0414feee886d7a743998fc7ffb.
+- `docs/src/assets/brand/theme-forge-terminal-nova-mark-on-light.svg`: Git blob 184978caed40392052ef6900b8b3c88801be5def.
 
 This inventory records provenance and approved treatments. It changes no
 license terms: these files, like the software, reusable theme resources and
