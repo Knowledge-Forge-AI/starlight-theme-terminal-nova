@@ -1,0 +1,62 @@
+@layer tfsl.overrides {
+:root[data-theme='light'] {
+  --tfos-editor-background: #faf1e8;
+  --tfos-editor-foreground: #262a33;
+  --tfos-editor-gutter-background: #faf1e8;
+  --tfos-editor-gutter-foreground: #33343b;
+  --tfos-editor-gutter-border: #9d9187;
+  --tfos-editor-active-line: #ede5dd;
+  --tfos-editor-active-line-gutter-foreground: #262a33;
+  --tfos-editor-cursor: #262a33;
+  --tfos-editor-selection: #debba6;
+  --tfos-editor-matching-bracket: #e7cdbc;
+  --tfos-editor-search-match: #debba6;
+  --tfos-editor-panel-background: #fffdfa;
+  --tfos-editor-panel-foreground: #262a33;
+  --tfos-editor-panel-border: #9d9187;
+  --tfos-editor-focus: #9c3e0b;
+  --tfos-editor-syntax-keyword: #8d3267;
+  --tfos-editor-syntax-string: #126475;
+  --tfos-editor-syntax-number: #756014;
+  --tfos-editor-syntax-constant: #756014;
+  --tfos-editor-syntax-function: #9c3e0b;
+  --tfos-editor-syntax-type: #262a33;
+  --tfos-editor-syntax-variable: #524598;
+  --tfos-editor-syntax-comment: #625a55;
+  --tfos-editor-syntax-punctuation: #262a33;
+  --tfos-editor-syntax-tag: #262a33;
+  --tfos-editor-syntax-attribute: #262a33;
+}
+
+:root {
+  --tfos-editor-background: #15181e;
+  --tfos-editor-foreground: #eee9e3;
+  --tfos-editor-gutter-background: #15181e;
+  --tfos-editor-gutter-foreground: #ddd7d0;
+  --tfos-editor-gutter-border: #50535d;
+  --tfos-editor-active-line: #22252a;
+  --tfos-editor-active-line-gutter-foreground: #eee9e3;
+  --tfos-editor-cursor: #eee9e3;
+  --tfos-editor-selection: #5b3a27;
+  --tfos-editor-matching-bracket: #442f24;
+  --tfos-editor-search-match: #5b3a27;
+  --tfos-editor-panel-background: #191c23;
+  --tfos-editor-panel-foreground: #eee9e3;
+  --tfos-editor-panel-border: #50535d;
+  --tfos-editor-focus: #ff8a3d;
+  --tfos-editor-syntax-keyword: #f1a8cd;
+  --tfos-editor-syntax-string: #83d9dd;
+  --tfos-editor-syntax-number: #e5cf8a;
+  --tfos-editor-syntax-constant: #e5cf8a;
+  --tfos-editor-syntax-function: #ffac75;
+  --tfos-editor-syntax-type: #eee9e3;
+  --tfos-editor-syntax-variable: #c6b2f3;
+  --tfos-editor-syntax-comment: #b9b4ad;
+  --tfos-editor-syntax-punctuation: #eee9e3;
+  --tfos-editor-syntax-tag: #eee9e3;
+  --tfos-editor-syntax-attribute: #eee9e3;
+}
+.sl-markdown-content .cm-editor * {
+  margin-top: 0;
+}
+}
