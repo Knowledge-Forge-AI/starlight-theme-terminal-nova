@@ -2,7 +2,7 @@
   "schema": "tfsl.package-provenance-v2",
   "producer": {
     "package": "@knowledge-forge-ai/theme-forge-stellar-loom",
-    "version": "0.5.0"
+    "version": "0.6.0"
   },
   "descriptor": {
     "schema": "tfsl.theme-descriptor-v2",
@@ -13,7 +13,7 @@
     "adapter": "starlight-v0.42",
     "selectedAccent": "orange",
     "accent": "orange",
-    "inputDigest": "dc6292e53abad62767f58ca3ab05aa558c950306bc95224b4a3512e6134fd85e",
+    "inputDigest": "e3480695ac41454e36913e36724ed3a5259d9f545403aea633e7ece585632133",
     "outputDigest": "328439213f29cf6e05ac7df7323d2dda5336bce9228825b26a16b34a1beadcb7",
     "inventoryDigest": "27185445712f03de4d27060660f95827cb49d5bfd553bf07db93b99ab20304cb",
     "catalogIdentity": "tfsl.starlight-component-catalog-v1",
@@ -31,21 +31,21 @@
       ],
       "semantic": "tfsl.theme-compiler-v2-catalog-1",
       "compiler": "@knowledge-forge-ai/theme-forge-stellar-loom",
-      "compilerVersion": "0.5.0"
+      "compilerVersion": "0.6.0"
     }
   },
   "packageName": "@knowledge-forge-ai/starlight-theme-terminal-nova",
-  "packageVersion": "0.5.0",
+  "packageVersion": "0.6.0",
   "language": "typescript",
-  "inventoryDigest": "08560da3ab7847363ee537e35fc5e8086b7324d7ac94f9a27442e428fc1a071f",
+  "inventoryDigest": "8f3d8f902b25e9c503b6aadccfe710c4a7a2f7e6dcd84736c8dbadc05500af1b",
   "inventoryExcludes": [
     "provenance.json"
   ],
   "files": [
     {
       "path": "CHANGELOG.md",
-      "size": 3469,
-      "sha256": "320fa4818b1ec7da2a4c3ca1860ab8a2d83b072062f5b2178fba9552f8eda2f5"
+      "size": 4141,
+      "sha256": "6fd5d853fe0d6bfd77f3171d130d71b9f9ed93cecfb53928c724b1d50bb1bbb2"
     },
     {
       "path": "COMMERCIAL-LICENSE.md",
@@ -64,8 +64,8 @@
     },
     {
       "path": "README.md",
-      "size": 4171,
-      "sha256": "b48584f5ed1ec7faa45dcd8869bf9b854df37b48877fe0219f330a3367dc334f"
+      "size": 5266,
+      "sha256": "fd99599c7b3f08adb967085f5ab2dd9914e7f5724f676e0e5667c39c49236227"
     },
     {
       "path": "assets/loom-orbit.svg",
@@ -115,17 +115,17 @@
     {
       "path": "dist/index.d.ts.map",
       "size": 201,
-      "sha256": "3dcdda9e9593e6f343a87fe77a95e5bd99e3953030e891f70be1061f7a460b09"
+      "sha256": "688aa8973597efb8124710d80ab1d51db6ea88c478412f512d52061a75a7748a"
     },
     {
       "path": "dist/index.js",
-      "size": 6661,
-      "sha256": "96447b4b38c1e76761274aaafb76e9de74f28a75e724aa0de5cc7e9a791f178e"
+      "size": 7027,
+      "sha256": "d1c6a5ba44a84965d499e2b10179aee2e635217a275053a961faeeeded6a4917"
     },
     {
       "path": "dist/index.js.map",
-      "size": 5780,
-      "sha256": "06efbb84fb5b9d2e56c4c0a292980cab2c51349e579681dedf98b65333c9974d"
+      "size": 5896,
+      "sha256": "1354274d54078325d93fcf364686323abc65c0b531e8e9ad0c63d91eef8ce197"
     },
     {
       "path": "dist/middleware.d.ts",
@@ -168,14 +168,59 @@
       "sha256": "e9025c2943ce8579e7bee4b6a5f3429f9e237c6c5e8f1a7a12c9ed319c872c2f"
     },
     {
+      "path": "editor/index.d.ts",
+      "size": 313,
+      "sha256": "15366b450ff5b0430f19c6009f1e95152c3df470dc7f8198a93e3acf0341d02b"
+    },
+    {
+      "path": "editor/index.js",
+      "size": 4892,
+      "sha256": "ab04a8463152ef075c0d72e7a33d5928485439b0b1bc503a5095575a3fcfeb59"
+    },
+    {
+      "path": "editor/theme.css",
+      "size": 2232,
+      "sha256": "b8650f5eafc01f71e4942c5dc030e5dfca132f4520e713284fdaed2b63df6261"
+    },
+    {
+      "path": "math/LICENSE-temml.txt",
+      "size": 1074,
+      "sha256": "12b4e5592a12baaf50637881f2cb9d66667b26b8d51a73cd8f0d6bcefe176ab6"
+    },
+    {
+      "path": "math/Temml.woff2",
+      "size": 9404,
+      "sha256": "fc70501355ae6d38ff0b80f825af153557d5f2f474198d6b9b7dd2d3a291a0cc"
+    },
+    {
+      "path": "math/integration.d.ts",
+      "size": 106,
+      "sha256": "3a3ab56e6bb28eedfad813e08d1a92f19f3de5660aea84a2d63478efd47c3d5e"
+    },
+    {
+      "path": "math/integration.js",
+      "size": 2663,
+      "sha256": "f78e21202f6e2d48939cbd28ab85d2741227fa38a165ece25d81bba1fa98a7e9"
+    },
+    {
+      "path": "math/temml-local.css",
+      "size": 8992,
+      "sha256": "544f4e3fee4c36f4568e4f145fa626dc9573c5f4c96c523aadcc433c3989a239"
+    },
+    {
+      "path": "math/theme.css",
+      "size": 786,
+      "sha256": "5fc020bcdf5cb43b32a30848f23432db787f231a701d8094eeccc54ceab7256d"
+    },
+    {
       "path": "package.json",
-      "size": 1941,
-      "sha256": "931dcb318a6e3d175b5e20831d0d749ba8451d6c04c8778583fff4f8cdc1e6ce"
+      "size": 2253,
+      "sha256": "b3924ff9298afa5330ee24f0e15418d0abde11fd28f49689a675d35f49a9caf2"
     },
     {
       "path": "src/index.ts",
-      "size": 6596,
-      "sha256": "72ef9a29ada0d1e939564c2ff4b02bc571659dafa6db87387435c47a1915145f"
+      "size": 6951,
+      "sha256": "9a37bcb3de84e47a9934e3f0edf31a305f7b2cfab992bc57b2d4c7652c0ed03d"
     },
     {
       "path": "src/middleware.ts",
@@ -260,12 +305,12 @@
     {
       "path": "theme.descriptor.json",
       "size": 1152,
-      "sha256": "ccaafdd44f19cf56dab5fa3a5442a8b425b9bec6413b5c53ab8fc972ce47bbc2"
+      "sha256": "2ae171fbb338f8a46ee67b3f6cb338fbdd4cf602780c2388a6f6b4089b5b1872"
     },
     {
       "path": "theme.json",
-      "size": 11140,
-      "sha256": "dc6292e53abad62767f58ca3ab05aa558c950306bc95224b4a3512e6134fd85e"
+      "size": 11198,
+      "sha256": "e3480695ac41454e36913e36724ed3a5259d9f545403aea633e7ece585632133"
     },
     {
       "path": "tsconfig.json",

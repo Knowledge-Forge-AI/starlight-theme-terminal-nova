@@ -2,13 +2,13 @@
   "schema": "tfsb.nova-rc-inputs-v1",
   "compiler": {
     "name": "@knowledge-forge-ai/theme-forge-stellar-loom",
-    "version": "0.5.0",
-    "sha256": "4e7a7d436c09ba111f5dca8101876c6e085ad15859d96bab8f728c5669880b5f"
+    "version": "0.6.0",
+    "sha256": "b740de305ee97966601a1d5f0941e17f22859c8338797f798a78193b10a05cec"
   },
   "burst": {
     "name": "@knowledge-forge-ai/theme-forge-stellar-burst",
     "version": "0.7.0",
     "sha256": "c4b609a0b4705b17483577d5bde5deea518a83af08ce4d93c4662fa7cacc7d88"
   },
-  "generatedPackageTreeDigest": "6faf946ddd2d4d082d7f6defb3fd9cfc21aa9bf5879fac5cfecf1149c833964e"
+  "generatedPackageTreeDigest": "868edabb9fcee6766a87b226260ba26b8ac5db641f21ee225ccfc471b14c796b"
 }

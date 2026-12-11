@@ -235,6 +235,10 @@
     "pageTitle": "page-title-frame"
   },
   "defaultAccent": "orange",
+  "features": {
+    "editor": true,
+    "math": true
+  },
   "fonts": [],
   "layoutPreset": "standard",
   "name": "terminal-nova",
