@@ -3,12 +3,12 @@
   "compiler": {
     "name": "@knowledge-forge-ai/theme-forge-stellar-loom",
     "version": "0.6.0",
-    "sha256": "b740de305ee97966601a1d5f0941e17f22859c8338797f798a78193b10a05cec"
+    "sha256": "cb279156914eea2e7033b1db9266cd37b730ea5c4d99d71a4b6597351f22c436"
   },
   "burst": {
     "name": "@knowledge-forge-ai/theme-forge-stellar-burst",
     "version": "0.7.0",
     "sha256": "c4b609a0b4705b17483577d5bde5deea518a83af08ce4d93c4662fa7cacc7d88"
   },
-  "generatedPackageTreeDigest": "868edabb9fcee6766a87b226260ba26b8ac5db641f21ee225ccfc471b14c796b"
+  "generatedPackageTreeDigest": "cd967c14f8f73d659dd435d5e20aec5c1059c6fa6ca51f60109f7225ec49f010"
 }

@@ -37,7 +37,7 @@
   "packageName": "@knowledge-forge-ai/starlight-theme-terminal-nova",
   "packageVersion": "0.6.0",
   "language": "typescript",
-  "inventoryDigest": "8f3d8f902b25e9c503b6aadccfe710c4a7a2f7e6dcd84736c8dbadc05500af1b",
+  "inventoryDigest": "f5aef4e45e7e33949bef1ed4af96b50c8b6f6c84567ae91bc6fa10edb9f3822f",
   "inventoryExcludes": [
     "provenance.json"
   ],
@@ -199,8 +199,8 @@
     },
     {
       "path": "math/integration.js",
-      "size": 2663,
-      "sha256": "f78e21202f6e2d48939cbd28ab85d2741227fa38a165ece25d81bba1fa98a7e9"
+      "size": 3443,
+      "sha256": "2f30c8b35a74d990055f73a37eb656cc431da9cd224070e8c47f196e4e4627b2"
     },
     {
       "path": "math/temml-local.css",

@@ -5,13 +5,25 @@ import temml from "temml";
 
 const NAME = "@knowledge-forge-ai/starlight-theme-terminal-nova/math";
 
+// Every invalid expression seen while rendering. Some Astro versions catch the
+// error thrown below and carry on, so the build hooks check this list too.
+const failures = new Set();
+
 function render(value, displayMode, where) {
   try {
     return temml.renderToString(value, { displayMode, annotate: true, throwOnError: true });
   } catch (error) {
     const reason = error instanceof Error ? error.message : String(error);
-    throw new Error(`${NAME}: invalid TeX ${displayMode ? "display" : "inline"} math in ${where}: ${JSON.stringify(value)}\n${reason}`);
+    const message = `${NAME}: invalid TeX ${displayMode ? "display" : "inline"} math in ${where}: ${JSON.stringify(value)}\n${reason}`;
+    failures.add(message);
+    throw new Error(message);
   }
+}
+
+function failOnRecordedErrors() {
+  if (failures.size === 0) return;
+  const count = failures.size;
+  throw new Error(`${NAME}: ${count} invalid TeX expression${count === 1 ? "" : "s"}; the build stops:\n${[...failures].join("\n")}`);
 }
 
 function satteriMath(context) {
@@ -63,6 +75,11 @@ export default function tfslMath() {
           throw new Error(`${NAME}: unsupported Markdown processor ${JSON.stringify(processor?.name)}; use satteri() or unified()`);
         }
       },
+      // Content is rendered before these run, so the first one that sees a
+      // recorded failure stops the build. The dev server is left running.
+      "astro:build:setup": failOnRecordedErrors,
+      "astro:build:generated": failOnRecordedErrors,
+      "astro:build:done": failOnRecordedErrors,
     },
   };
 }
