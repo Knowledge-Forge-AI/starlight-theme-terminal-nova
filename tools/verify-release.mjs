@@ -73,16 +73,17 @@ export async function verifyRelease(root) {
   const readJson = async path => JSON.parse(await readFile(join(root, path), "utf8"));
   const pkg = await readJson("package.json");
   assert.equal(pkg.name, "@knowledge-forge-ai/starlight-theme-terminal-nova");
-  assert.equal(pkg.version, "0.5.0");
+  assert.equal(pkg.version, "0.6.0");
   assert(!/release candidate/i.test(pkg.description));
-  assert.equal(Object.keys(pkg.dependencies ?? {}).length, 0);
+  // Loom's math feature renders with Temml; it is the only runtime dependency.
+  assert.deepEqual(pkg.dependencies ?? {}, { temml: "0.14.1" });
   const provenance = await readJson("provenance.json");
   assert.equal(provenance.schema, "tfsl.package-provenance-v2");
   assert.equal(provenance.producer.package, "@knowledge-forge-ai/theme-forge-stellar-loom");
-  assert.equal(provenance.producer.version, "0.5.0");
+  assert.equal(provenance.producer.version, "0.6.0");
   assert.equal(provenance.packageName, pkg.name);
   assert.deepEqual(provenance.inventoryExcludes, ["provenance.json"]);
-  assert.equal(provenance.packageVersion, "0.5.0");
+  assert.equal(provenance.packageVersion, "0.6.0");
   assert.equal(new Set(provenance.files.map(file => file.path)).size, provenance.files.length);
   for (const file of provenance.files) {
     const bytes = await readFile(join(root, localPath(file.path)));
@@ -109,7 +110,7 @@ export async function verifyRelease(root) {
   assert.equal(currentQualification.compilerVersion, "0.7.0");
   assert.equal(currentQualification.artifactSha256, inputs.burst.sha256);
   assert.equal(inputs.burst.version, "0.7.0");
-  assert.equal(inputs.compiler.version, "0.5.0");
+  assert.equal(inputs.compiler.version, "0.6.0");
   for (const scene of manifest.scenes) {
     assert.equal(basename(scene.svgFile), scene.svgFile);
     const bytes = await readFile(join(root, "graphics", scene.svgFile));

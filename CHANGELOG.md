@@ -5,7 +5,20 @@ All notable changes to `@knowledge-forge-ai/starlight-theme-terminal-nova` will 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [0.5.0] - Unreleased
+## [0.6.0] - Unreleased
+
+Minor release regenerating the unchanged Forge Console 0.4.0 theme with Stellar Loom 0.6.0 and turning on its optional math and code editor features.
+
+### Added
+
+- **Math**: `$…$` and `$$…$$` render to MathML with Temml through an Astro integration the theme plugin registers; invalid TeX fails the build. Temml's stylesheet, font and license ship in `math/`, and `temml` becomes a dependency.
+- **Code editor**: a CodeMirror 6 theme, exported as `./editor`, whose colours match the code blocks in both modes.
+
+### Changed
+
+- **Loom 0.6.0 Provenance**: Strict package provenance bound to `@knowledge-forge-ai/theme-forge-stellar-loom@0.6.0`.
+
+## [0.5.0] - 2026-11-07
 
 Minor package release retaining the Forge Console 0.4.0 theme/profile and the existing Loom 0.5.0 and Burst 0.7.0 inputs.
 

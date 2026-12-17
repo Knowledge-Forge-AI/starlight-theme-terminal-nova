@@ -56,7 +56,7 @@ jobs:
           cache: npm
           cache-dependency-path: demo/package-lock.json
 
-      - name: Require candidate 0.5.0 package identity and legal files
+      - name: Require candidate 0.6.0 package identity and legal files
         run: |
           test -f LICENSE
           test -f NOTICE
@@ -64,28 +64,28 @@ jobs:
           node --input-type=module <<'NODE'
           import { readFileSync } from "node:fs";
           const packageJson = JSON.parse(readFileSync("package.json", "utf8"));
-          if (packageJson.name !== "@knowledge-forge-ai/starlight-theme-terminal-nova" || packageJson.version !== "0.5.0") {
-            throw new Error("STTN package identity is not the owner-approved 0.5.0 candidate source");
+          if (packageJson.name !== "@knowledge-forge-ai/starlight-theme-terminal-nova" || packageJson.version !== "0.6.0") {
+            throw new Error("STTN package identity is not the owner-approved 0.6.0 candidate source");
           }
           NODE
 
-      - name: Pack and bind the exact 0.5.0 candidate tarball
+      - name: Pack and bind the exact 0.6.0 candidate tarball
         run: |
           npm pack --ignore-scripts --json > "$RUNNER_TEMP/sttn-pack.json"
           node --input-type=module <<'NODE'
           import { readFileSync } from "node:fs";
           import path from "node:path";
           const records = JSON.parse(readFileSync(`${process.env.RUNNER_TEMP}/sttn-pack.json`, "utf8"));
-          const expectedFilename = "knowledge-forge-ai-starlight-theme-terminal-nova-0.5.0.tgz";
+          const expectedFilename = "knowledge-forge-ai-starlight-theme-terminal-nova-0.6.0.tgz";
           if (!Array.isArray(records) || records.length !== 1) throw new Error("unexpected npm pack record count");
           const record = records[0];
-          if (record.name !== "@knowledge-forge-ai/starlight-theme-terminal-nova" || record.version !== "0.5.0" || record.filename !== expectedFilename || record.size <= 0) {
+          if (record.name !== "@knowledge-forge-ai/starlight-theme-terminal-nova" || record.version !== "0.6.0" || record.filename !== expectedFilename || record.size <= 0) {
             throw new Error(`unexpected STTN pack identity: ${JSON.stringify({ name: record.name, version: record.version, filename: record.filename, size: record.size })}`);
           }
           if (path.basename(record.filename) !== expectedFilename) throw new Error("STTN pack filename is not stable");
           NODE
-          test -s "$GITHUB_WORKSPACE/knowledge-forge-ai-starlight-theme-terminal-nova-0.5.0.tgz"
-          echo "STTN_TARBALL=$GITHUB_WORKSPACE/knowledge-forge-ai-starlight-theme-terminal-nova-0.5.0.tgz" >> "$GITHUB_ENV"
+          test -s "$GITHUB_WORKSPACE/knowledge-forge-ai-starlight-theme-terminal-nova-0.6.0.tgz"
+          echo "STTN_TARBALL=$GITHUB_WORKSPACE/knowledge-forge-ai-starlight-theme-terminal-nova-0.6.0.tgz" >> "$GITHUB_ENV"
 
       - name: Install demo dependencies
         run: npm ci --ignore-scripts --prefix demo
@@ -103,8 +103,11 @@ jobs:
           test -f demo/dist/index.html
           test -f demo/dist/404.html
 
-      - name: Audit demo production dependencies
-        run: npm audit --omit=dev --prefix demo
+      - name: Audit demo production dependencies against the TODO list
+        run: |
+          status=0
+          npm audit --omit=dev --prefix demo --json > "$RUNNER_TEMP/npm-audit-demo.json" || status=$?
+          node tools/ci/npm-audit-gate.mjs --report "$RUNNER_TEMP/npm-audit-demo.json" --scope demo --npm-status "$status"
 
       - name: Upload STTN Pages artifact
         uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3.0.1

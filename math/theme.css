@@ -1,0 +1,39 @@
+@layer tfsl.overrides {
+:root[data-theme='light'] {
+  --tfos-math-color: #262a33;
+  --tfos-math-tag-color: #625a55;
+  --tfos-math-link-color: #9c3e0b;
+  --tfos-math-display-margin-block: var(--sl-content-gap-y);
+}
+
+:root {
+  --tfos-math-color: #eee9e3;
+  --tfos-math-tag-color: #b9b4ad;
+  --tfos-math-link-color: #ff8a3d;
+  --tfos-math-display-margin-block: var(--sl-content-gap-y);
+}
+
+math {
+  color: var(--tfos-math-color);
+}
+
+math.tml-display {
+  margin-block: var(--tfos-math-display-margin-block);
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+.tml-tag,
+.tml-eqn::before {
+  color: var(--tfos-math-tag-color);
+}
+
+math [href] {
+  color: var(--tfos-math-link-color);
+}
+.sl-markdown-content math:not(.tml-display),
+.sl-markdown-content math * {
+  margin-top: 0;
+}
+}
