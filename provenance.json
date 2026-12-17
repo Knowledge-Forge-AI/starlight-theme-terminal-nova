@@ -2,18 +2,18 @@
   "schema": "tfsl.package-provenance-v2",
   "producer": {
     "package": "@knowledge-forge-ai/theme-forge-stellar-loom",
-    "version": "0.3.0"
+    "version": "0.6.0"
   },
   "descriptor": {
     "schema": "tfsl.theme-descriptor-v2",
     "schemaVersion": 2,
     "themeSchemaVersion": "tfsl.theme-v2",
     "themeName": "terminal-nova",
-    "themeVersion": "0.3.0",
+    "themeVersion": "0.4.0",
     "adapter": "starlight-v0.42",
     "selectedAccent": "orange",
     "accent": "orange",
-    "inputDigest": "d47cc634f03613690d8535e2e8fa340a053484652356f918ddff20855b76e702",
+    "inputDigest": "e3480695ac41454e36913e36724ed3a5259d9f545403aea633e7ece585632133",
     "outputDigest": "328439213f29cf6e05ac7df7323d2dda5336bce9228825b26a16b34a1beadcb7",
     "inventoryDigest": "27185445712f03de4d27060660f95827cb49d5bfd553bf07db93b99ab20304cb",
     "catalogIdentity": "tfsl.starlight-component-catalog-v1",
@@ -31,26 +31,26 @@
       ],
       "semantic": "tfsl.theme-compiler-v2-catalog-1",
       "compiler": "@knowledge-forge-ai/theme-forge-stellar-loom",
-      "compilerVersion": "0.3.0"
+      "compilerVersion": "0.6.0"
     }
   },
   "packageName": "@knowledge-forge-ai/starlight-theme-terminal-nova",
-  "packageVersion": "0.3.0",
+  "packageVersion": "0.6.0",
   "language": "typescript",
-  "inventoryDigest": "23c43de3113eed93c073d9c4df880b9882c3a43278cb4efc5543d7f15e58bfd9",
+  "inventoryDigest": "f5aef4e45e7e33949bef1ed4af96b50c8b6f6c84567ae91bc6fa10edb9f3822f",
   "inventoryExcludes": [
     "provenance.json"
   ],
   "files": [
     {
       "path": "CHANGELOG.md",
-      "size": 2506,
-      "sha256": "746264e9ad184f42576875d3daa32bf7bc173c1b1b7f7776896f5205e517c15b"
+      "size": 4141,
+      "sha256": "6fd5d853fe0d6bfd77f3171d130d71b9f9ed93cecfb53928c724b1d50bb1bbb2"
     },
     {
       "path": "COMMERCIAL-LICENSE.md",
-      "size": 936,
-      "sha256": "0b00fde887e951ab87dddb48d137a35ec9107766e3bd51f720be96f74139390d"
+      "size": 946,
+      "sha256": "96b2d9ba30604c9724b6471cfe528e0805af96cd7bb67feb0a23b3793012f6eb"
     },
     {
       "path": "LICENSE",
@@ -59,13 +59,13 @@
     },
     {
       "path": "NOTICE",
-      "size": 719,
-      "sha256": "7f118fced3a958f49d04845fc3f6b5e6a2191c125f1a49555d96896f2c6ccf60"
+      "size": 729,
+      "sha256": "9955272d1e180019a90511b3edd5bebe38fb1cef1329f3c108924c16bab98ca8"
     },
     {
       "path": "README.md",
-      "size": 3457,
-      "sha256": "056603d1439f10874ef5600833612672efa41a1181dfdbfb90e3293924dae387"
+      "size": 5266,
+      "sha256": "fd99599c7b3f08adb967085f5ab2dd9914e7f5724f676e0e5667c39c49236227"
     },
     {
       "path": "assets/loom-orbit.svg",
@@ -115,17 +115,17 @@
     {
       "path": "dist/index.d.ts.map",
       "size": 201,
-      "sha256": "3dcdda9e9593e6f343a87fe77a95e5bd99e3953030e891f70be1061f7a460b09"
+      "sha256": "688aa8973597efb8124710d80ab1d51db6ea88c478412f512d52061a75a7748a"
     },
     {
       "path": "dist/index.js",
-      "size": 6661,
-      "sha256": "96447b4b38c1e76761274aaafb76e9de74f28a75e724aa0de5cc7e9a791f178e"
+      "size": 7027,
+      "sha256": "d1c6a5ba44a84965d499e2b10179aee2e635217a275053a961faeeeded6a4917"
     },
     {
       "path": "dist/index.js.map",
-      "size": 5780,
-      "sha256": "06efbb84fb5b9d2e56c4c0a292980cab2c51349e579681dedf98b65333c9974d"
+      "size": 5896,
+      "sha256": "1354274d54078325d93fcf364686323abc65c0b531e8e9ad0c63d91eef8ce197"
     },
     {
       "path": "dist/middleware.d.ts",
@@ -168,14 +168,59 @@
       "sha256": "e9025c2943ce8579e7bee4b6a5f3429f9e237c6c5e8f1a7a12c9ed319c872c2f"
     },
     {
+      "path": "editor/index.d.ts",
+      "size": 313,
+      "sha256": "15366b450ff5b0430f19c6009f1e95152c3df470dc7f8198a93e3acf0341d02b"
+    },
+    {
+      "path": "editor/index.js",
+      "size": 4892,
+      "sha256": "ab04a8463152ef075c0d72e7a33d5928485439b0b1bc503a5095575a3fcfeb59"
+    },
+    {
+      "path": "editor/theme.css",
+      "size": 2232,
+      "sha256": "b8650f5eafc01f71e4942c5dc030e5dfca132f4520e713284fdaed2b63df6261"
+    },
+    {
+      "path": "math/LICENSE-temml.txt",
+      "size": 1074,
+      "sha256": "12b4e5592a12baaf50637881f2cb9d66667b26b8d51a73cd8f0d6bcefe176ab6"
+    },
+    {
+      "path": "math/Temml.woff2",
+      "size": 9404,
+      "sha256": "fc70501355ae6d38ff0b80f825af153557d5f2f474198d6b9b7dd2d3a291a0cc"
+    },
+    {
+      "path": "math/integration.d.ts",
+      "size": 106,
+      "sha256": "3a3ab56e6bb28eedfad813e08d1a92f19f3de5660aea84a2d63478efd47c3d5e"
+    },
+    {
+      "path": "math/integration.js",
+      "size": 3443,
+      "sha256": "2f30c8b35a74d990055f73a37eb656cc431da9cd224070e8c47f196e4e4627b2"
+    },
+    {
+      "path": "math/temml-local.css",
+      "size": 8992,
+      "sha256": "544f4e3fee4c36f4568e4f145fa626dc9573c5f4c96c523aadcc433c3989a239"
+    },
+    {
+      "path": "math/theme.css",
+      "size": 786,
+      "sha256": "5fc020bcdf5cb43b32a30848f23432db787f231a701d8094eeccc54ceab7256d"
+    },
+    {
       "path": "package.json",
-      "size": 1941,
-      "sha256": "ab078dffe182838ce425b09a2254643db65ed0b3703bb27db93bfeff3fa4dbcc"
+      "size": 2253,
+      "sha256": "b3924ff9298afa5330ee24f0e15418d0abde11fd28f49689a675d35f49a9caf2"
     },
     {
       "path": "src/index.ts",
-      "size": 6596,
-      "sha256": "72ef9a29ada0d1e939564c2ff4b02bc571659dafa6db87387435c47a1915145f"
+      "size": 6951,
+      "sha256": "9a37bcb3de84e47a9934e3f0edf31a305f7b2cfab992bc57b2d4c7652c0ed03d"
     },
     {
       "path": "src/middleware.ts",
@@ -191,6 +236,36 @@
       "path": "styles/accent.css",
       "size": 693,
       "sha256": "2d0dcd05a9daf8d1e2d8a52ef9d9cb3921164b968c3e6fc9026fd9d15eff8176"
+    },
+    {
+      "path": "styles/appearances-sttn/anime.css",
+      "size": 10915,
+      "sha256": "99b3d65d28a2a7612f253971ab30c8f746c6aff3d2695db82e52156082dd9c93"
+    },
+    {
+      "path": "styles/appearances-sttn/developer.css",
+      "size": 10917,
+      "sha256": "2c12f2220958e9233570c51ebb5b13e8c0caa4523aa1cd88a34cc6c2ba589fcf"
+    },
+    {
+      "path": "styles/appearances-sttn/gamer.css",
+      "size": 10915,
+      "sha256": "6cd6fbcda1124d47383b8f99fec7b5cba1564677333fcd833d18d0b313eb6b8e"
+    },
+    {
+      "path": "styles/appearances-sttn/graphic-designer.css",
+      "size": 10916,
+      "sha256": "dede2e61fe3ae76bf93f09a93daaba03c5fe95cf7f260ea68290efc8f3595f4c"
+    },
+    {
+      "path": "styles/appearances-sttn/nebular.css",
+      "size": 10907,
+      "sha256": "b6e74c12cd4eed6dd6e7cba28bead4892dee6fafc24af96ab57349ea51ec26cc"
+    },
+    {
+      "path": "styles/appearances-sttn/terminal-nova.css",
+      "size": 10922,
+      "sha256": "328439213f29cf6e05ac7df7323d2dda5336bce9228825b26a16b34a1beadcb7"
     },
     {
       "path": "styles/base.css",
@@ -230,12 +305,12 @@
     {
       "path": "theme.descriptor.json",
       "size": 1152,
-      "sha256": "759f31935d245f5f9d0c01bd97d1c37a247cf82b54efc6e2a87e318e9374b0d4"
+      "sha256": "2ae171fbb338f8a46ee67b3f6cb338fbdd4cf602780c2388a6f6b4089b5b1872"
     },
     {
       "path": "theme.json",
-      "size": 11140,
-      "sha256": "d47cc634f03613690d8535e2e8fa340a053484652356f918ddff20855b76e702"
+      "size": 11198,
+      "sha256": "e3480695ac41454e36913e36724ed3a5259d9f545403aea633e7ece585632133"
     },
     {
       "path": "tsconfig.json",
@@ -244,5 +319,94 @@
     }
   ],
   "fonts": [],
-  "fontLicenses": []
+  "fontLicenses": [],
+  "appearanceProjection": {
+    "schema": "tfsl.sttn-appearance-projection-v1",
+    "inventoryDigest": "d9f94a7f5ce0730098d840e409ca588caefc2e05c45fbec02d749d25f418fb51",
+    "sourceCatalogSha256": "0e635f5efc8d0df6867601530c26a919e992f9dc5170666b39fbbb0847a39351",
+    "sourceCatalogRawSha256": "5d06b5803a0c68e2dc1c979a5ace407eb417c5358372c2f96319a112945a1a01",
+    "sourceInventoryDigest": "2fe8c19a31de88c01ebb50e331c53132aecbe704849be80497e5408cdff9f69f",
+    "producerInventoryDigest": "f9c9a4868aa8ecc0340cc428546743657094df41caf9dd8db19727f4b4c7f47e",
+    "templateSha256": "436e278cdbe3a37e06048504df3897d65230318f17b7ebd754060c2866703324",
+    "engines": [
+      {
+        "role": "solar",
+        "package": "@knowledge-forge-ai/theme-forge-solar-sail",
+        "version": "0.3.0",
+        "sha256": "65070c3478a1d55476c1b09fbe1dcadfdf7c3d3aa54a154bc9ac9e299411f415",
+        "integrity": "sha512-UFXyo3upUlj7x7eCMn9Aay9OlvnDhNZ4recQhl9YWA2OSAKnjNQGJZBfbYS6Q0XUO+nZY+oEG1Nvu3xAOuo8vg=="
+      },
+      {
+        "role": "loom",
+        "package": "@knowledge-forge-ai/theme-forge-stellar-loom",
+        "version": "0.5.0",
+        "sha256": "4e7a7d436c09ba111f5dca8101876c6e085ad15859d96bab8f728c5669880b5f",
+        "integrity": "sha512-1tgZbcrBCxLZj0rkhCX7XnEVUCAmecS2FefY7TPnjP9o82vSjKnj3h6g3DX/QT7u3CWn+pXfPzQokrlrp6Q8iQ=="
+      }
+    ],
+    "profiles": [
+      {
+        "id": "terminal-nova",
+        "sha256": "fe3c5e92ef17171bb018356e72d31e825291d81bb225a167885adea5dcf330bf"
+      },
+      {
+        "id": "nebular",
+        "sha256": "fbe0dd3e46ca587f15e3ff221cf24b23e16321b7cca32c28bd1a7d31c20f9c88"
+      },
+      {
+        "id": "developer",
+        "sha256": "7b873b36bf4f0d141e70b72a11dbc6dac7f8250de0b2479b84fe014d629597a8"
+      },
+      {
+        "id": "graphic-designer",
+        "sha256": "a8e06be7ebda519fcc2181d7daa8f4dbb86ca473cc3245ea710af27ba0c56232"
+      },
+      {
+        "id": "anime",
+        "sha256": "af5a25686b15935226937209e2e4d020a3a5db229bd087dcc82637128ec6edda"
+      },
+      {
+        "id": "gamer",
+        "sha256": "f5880e7d49d6f8f3550c7ad2f338b0fc6036c7b70f053534da1947428cd4a303"
+      }
+    ],
+    "members": [
+      {
+        "id": "terminal-nova",
+        "output": "styles/appearances-sttn/terminal-nova.css",
+        "bytes": 10922,
+        "sha256": "328439213f29cf6e05ac7df7323d2dda5336bce9228825b26a16b34a1beadcb7"
+      },
+      {
+        "id": "nebular",
+        "output": "styles/appearances-sttn/nebular.css",
+        "bytes": 10907,
+        "sha256": "b6e74c12cd4eed6dd6e7cba28bead4892dee6fafc24af96ab57349ea51ec26cc"
+      },
+      {
+        "id": "developer",
+        "output": "styles/appearances-sttn/developer.css",
+        "bytes": 10917,
+        "sha256": "2c12f2220958e9233570c51ebb5b13e8c0caa4523aa1cd88a34cc6c2ba589fcf"
+      },
+      {
+        "id": "graphic-designer",
+        "output": "styles/appearances-sttn/graphic-designer.css",
+        "bytes": 10916,
+        "sha256": "dede2e61fe3ae76bf93f09a93daaba03c5fe95cf7f260ea68290efc8f3595f4c"
+      },
+      {
+        "id": "anime",
+        "output": "styles/appearances-sttn/anime.css",
+        "bytes": 10915,
+        "sha256": "99b3d65d28a2a7612f253971ab30c8f746c6aff3d2695db82e52156082dd9c93"
+      },
+      {
+        "id": "gamer",
+        "output": "styles/appearances-sttn/gamer.css",
+        "bytes": 10915,
+        "sha256": "6cd6fbcda1124d47383b8f99fec7b5cba1564677333fcd833d18d0b313eb6b8e"
+      }
+    ]
+  }
 }

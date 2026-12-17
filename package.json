@@ -1,9 +1,9 @@
 {
   "name": "@knowledge-forge-ai/starlight-theme-terminal-nova",
-  "version": "0.3.0",
+  "version": "0.6.0",
   "private": false,
   "type": "module",
-  "description": "Independent Terminal Nova documentation theme; Forge Console 0.3.0 design",
+  "description": "Independent Terminal Nova documentation theme; Forge Console 0.4.0 design",
   "license": "AGPL-3.0-or-later",
   "author": "The Knowledge Forge Authors",
   "exports": {
@@ -27,7 +27,13 @@
     "./middleware": {
       "types": "./dist/middleware.d.ts",
       "import": "./dist/middleware.js"
-    }
+    },
+    "./math/*": "./math/*",
+    "./editor": {
+      "types": "./editor/index.d.ts",
+      "import": "./editor/index.js"
+    },
+    "./editor/*": "./editor/*"
   },
   "files": [
     "dist",
@@ -46,11 +52,28 @@
     "CHANGELOG.md",
     "LICENSE",
     "NOTICE",
-    "COMMERCIAL-LICENSE.md"
+    "COMMERCIAL-LICENSE.md",
+    "math",
+    "editor"
   ],
+  "dependencies": {
+    "temml": "0.14.1"
+  },
   "peerDependencies": {
     "@astrojs/starlight": "^0.42.0",
-    "astro": "^7.3.1"
+    "astro": "^7.3.1",
+    "remark-math": "^6.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@astrojs/starlight": {
+      "optional": true
+    },
+    "astro": {
+      "optional": true
+    },
+    "remark-math": {
+      "optional": true
+    }
   },
   "engines": {
     "node": ">=22"
@@ -66,13 +89,5 @@
   "homepage": "https://github.com/Knowledge-Forge-AI/starlight-theme-terminal-nova#readme",
   "bugs": {
     "url": "https://github.com/Knowledge-Forge-AI/starlight-theme-terminal-nova/issues"
-  },
-  "peerDependenciesMeta": {
-    "@astrojs/starlight": {
-      "optional": true
-    },
-    "astro": {
-      "optional": true
-    }
   }
 }
