@@ -3,7 +3,7 @@
   "compiler": {
     "name": "@knowledge-forge-ai/theme-forge-stellar-loom",
     "version": "0.6.0",
-    "sha256": "cb279156914eea2e7033b1db9266cd37b730ea5c4d99d71a4b6597351f22c436"
+    "sha256": "1b9a859af40e9d6b56019431dee7fdf70e0ad8abad71ee40811268197e969d91"
   },
   "burst": {
     "name": "@knowledge-forge-ai/theme-forge-stellar-burst",
