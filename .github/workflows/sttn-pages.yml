@@ -103,8 +103,11 @@ jobs:
           test -f demo/dist/index.html
           test -f demo/dist/404.html
 
-      - name: Audit demo production dependencies
-        run: npm audit --omit=dev --prefix demo
+      - name: Audit demo production dependencies against the TODO list
+        run: |
+          status=0
+          npm audit --omit=dev --prefix demo --json > "$RUNNER_TEMP/npm-audit-demo.json" || status=$?
+          node tools/ci/npm-audit-gate.mjs --report "$RUNNER_TEMP/npm-audit-demo.json" --scope demo --npm-status "$status"
 
       - name: Upload STTN Pages artifact
         uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3.0.1
