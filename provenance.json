@@ -37,7 +37,7 @@
   "packageName": "@knowledge-forge-ai/starlight-theme-terminal-nova",
   "packageVersion": "0.6.0",
   "language": "typescript",
-  "inventoryDigest": "f5aef4e45e7e33949bef1ed4af96b50c8b6f6c84567ae91bc6fa10edb9f3822f",
+  "inventoryDigest": "fc60442142b44bbb3ecaf2eb0ea8e504b1cc5a0b683151a8b93517225eeef961",
   "inventoryExcludes": [
     "provenance.json"
   ],
@@ -45,7 +45,7 @@
     {
       "path": "CHANGELOG.md",
       "size": 4141,
-      "sha256": "6fd5d853fe0d6bfd77f3171d130d71b9f9ed93cecfb53928c724b1d50bb1bbb2"
+      "sha256": "5fc012a4d07111dc1fb9d2e76364df3a80cf2b261eb60e53e02cf99de7aee08a"
     },
     {
       "path": "COMMERCIAL-LICENSE.md",
@@ -64,8 +64,8 @@
     },
     {
       "path": "README.md",
-      "size": 5266,
-      "sha256": "fd99599c7b3f08adb967085f5ab2dd9914e7f5724f676e0e5667c39c49236227"
+      "size": 5208,
+      "sha256": "3386a8eb08cc4137acf6019e7f797a4b74c864eaf98af2a78f62046254b54889"
     },
     {
       "path": "assets/loom-orbit.svg",
