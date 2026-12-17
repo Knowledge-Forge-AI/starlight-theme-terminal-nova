@@ -159,7 +159,7 @@ ${metadata.description}
 
 Terminal Nova is an independent, first-party documentation theme built with Stellar Loom for [Astro Starlight](https://starlight.astro.build). Forge Console is the 0.4.0 design, featuring warm surfaces, disciplined monospace chrome, and an approved page-title-frame component override. Nova Observatory is retained as an editorial alternative in the project history.
 
-Version 0.6.0 is an unreleased candidate that regenerates the unchanged Forge Console 0.4.0 theme with Stellar Loom 0.6.0 and turns on math and a code editor theme, retaining the TypeScript distribution pipeline and book-chrome layout compilation alongside Theme v2 and catalog specification with orange primary and cyan alternate accents, responsive sidebar, catalog hero banner, and six canonical graphics. Version 0.5.0 remains the published baseline; its release history is preserved.
+Version 0.6.0 regenerates the unchanged Forge Console 0.4.0 theme with Stellar Loom 0.6.0 and turns on math and a code editor theme, retaining the TypeScript distribution pipeline and book-chrome layout compilation alongside Theme v2 and catalog specification with orange primary and cyan alternate accents, responsive sidebar, catalog hero banner, and six canonical graphics. The release history of earlier versions is preserved.
 
 [Repository](https://github.com/Knowledge-Forge-AI/starlight-theme-terminal-nova) · [Issues](https://github.com/Knowledge-Forge-AI/starlight-theme-terminal-nova/issues) · [License](./LICENSE)
 
@@ -266,7 +266,7 @@ All notable changes to \`${metadata.name}\` will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [0.6.0] - Unreleased
+## [0.6.0] - 2026-12-17
 
 Minor release regenerating the unchanged Forge Console 0.4.0 theme with Stellar Loom 0.6.0 and turning on its optional math and code editor features.
 
